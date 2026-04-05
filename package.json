@@ -1,0 +1,15 @@
+{
+  "name": "text-to-voice-converter",
+  "version": "1.0.0",
+  "description": "A simple text to voice converter",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
